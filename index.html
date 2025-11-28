@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Falcon King Oficial</title>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container header-content">
+            <h1 id="logo" class="logo-text">FALCON<span>KING</span></h1>
+            <nav>
+                <ul id="MenuItens" class="menu-nav">
+                    <li><a href="#inicio"><i class="fa-solid fa-house"></i>Início</a></li>
+                    <li><a href="#produtos"><i class="fa-solid fa-basket-shopping"></i>Produtos</a></li>
+                    <li><a href="#contato"><i class="fa-solid fa-envelope"></i>Contato</a></li>
+                    <li><a href="#login.html"><i class="fas fa-user"></i>Conta</a></li>
+                    <li><a href="#" class="cart-icon-link"><i class="fas fa-shopping-cart"></i><span id="cart-count" class="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Abrir Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <img src="img/Home (5).png" alt="Imagem de Destaque da Loja">
+    </section>
+
+    <div class="container main-content">
+        <h2 class="section-title">Nossos Produtos Mais Vendidos</h2>
+        <hr>
+        <section id="produtos" class="product-catalog">
+            <div class="products-grid"> 
+                
+                <article class="product-card" data-product-id="1" data-product-name="PC Gamer Completo" data-product-price="1899.90">
+                    <img src="https://m.media-amazon.com/images/I/71jDnDf3vXL._AC_SY300_SX300_QL70_ML2_.jpg"
+                        alt="PC Gamer Completo">
+                    <h3 class="product-title">PC Gamer Completo</h3>
+                    <p>PC Gamer Completo Intel Core i7 16GB SSD 512GB Monitor 19" Kit Gamer Strong Tech</p>
+                    <div class="product-price"><span>R$ 1.899,90</span></div>
+                    <p class="installment-text">Em até 12x de R$ 158,35 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(478)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="2" data-product-name="Fone de Ouvido Gamer" data-product-price="129.90">
+                    <img src="https://m.media-amazon.com/images/I/61hj6TZ6FwL._AC_SY300_SX300_QL70_ML2_.jpg"
+                        alt="Fone de Ouvido Gamer">
+                    <h3 class="product-title">Fone de Ouvido Gamer</h3>
+                    <p>Headset Gamer Luz Led RGB Compatível com Computador, Celular, Video Games</p>
+                    <div class="product-price"><span>R$ 129,90</span></div>
+                    <p class="installment-text">Em até 5x de R$ 25,99 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9734 <span class="review-count">(87)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="3" data-product-name="Cadeira Gamer" data-product-price="489.90">
+                    <img src="https://m.media-amazon.com/images/I/51KzZRzcFNL._AC_SY300_SX300_QL70_ML2_.jpg"
+                        alt="Cadeira Gamer Snake Lancaster Azul">
+                    <h3 class="product-title">Cadeira Gamer</h3>
+                    <p>Cadeira Gamer Snake Lancaster Azul - CGF001-A</p>
+                    <div class="product-price"><span>R$ 489,90</span></div>
+                    <p class="installment-text">Em até 10x de R$ 48,99 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9734 <span class="review-count">(76)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="4" data-product-name="Mouse Gamer Redragon" data-product-price="59.99">
+                    <img src="https://m.media-amazon.com/images/I/51Mlbc-KCqL._AC_SY300_SX300_QL70_ML2_.jpg"
+                        alt="Mouse Gamer Redragon Nix Wireless">
+                    <h3 class="product-title">Mouse Gamer Redragon</h3>
+                    <p>Nix, RGB, 10000DPI, 9 Botões, Wireless - M914-RGB - Preto</p>
+                    <div class="product-price"><span>R$ 59,99</span></div>
+                    <p class="installment-text">Em até 5x de R$ 11,99 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(215)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="5" data-product-name="Mouse Pad Gamer" data-product-price="79.90">
+                    <img src="https://m.media-amazon.com/images/I/51tUuGl-qkL._AC_SX300_SY300_QL70_ML2_.jpg"
+                        alt="Mouse Pad Gamer RGB Estendido">
+                    <h3 class="product-title">Mouse Pad Gamer</h3>
+                    <p>Mouse pad para jogos RGB, estendido macio com 14 modos de iluminação, 2 níveis de brilho...</p>
+                    <div class="product-price"><span>R$ 79,90</span></div>
+                    <p class="installment-text">Em até 5x de R$ 15,99 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(182)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="6" data-product-name="Microfone USB Gaming" data-product-price="229.90">
+                    <img src="https://m.media-amazon.com/images/I/71xaFuWWJnL._AC_SY300_SX300_QL70_ML2_.jpg"
+                        alt="Microfone USB Gaming RGB">
+                    <h3 class="product-title">Microfone USB Gaming</h3>
+                    <p>Microfone RGB para PC/Notebook, Mic with Boom Arm, Condensador de mesa/Braço.</p>
+                    <div class="product-price"><span>R$ 229,90</span></div>
+                    <p class="installment-text">Em até 6x de R$ 49,99 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9734 <span class="review-count">(95)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="7" data-product-name="Notebook ASUS Vivobook 15" data-product-price="3399.00">
+                    <img src="https://m.media-amazon.com/images/I/71XsKNBgSeL._AC_SX522_.jpg"
+                        alt="Notebook ASUS Vivobook 15">
+                    <h3 class="product-title">Notebook ASUS Vivobook 15</h3>
+                    <p>Intel Core i5, 16 GB, 512 GB SSD W11 Home, 15.6'' FHD, Quiet Blue -X1504VA-NJ1745W</p>
+                    <div class="product-price"><span>R$ 3.399,00</span></div>
+                    <p class="installment-text">Em até 12x de R$ 283,25 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(457)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="8" data-product-name="Monitor Gamer PHILIPS" data-product-price="734.90">
+                    <img src="https://m.media-amazon.com/images/I/61Wn+rSsYQL._AC_SY355_.jpg" alt="Monitor Gamer PHILIPS">
+                    <h3 class="product-title">Monitor Gamer PHILIPS</h3>
+                    <p>EVNIA 24" 180Hz 0,5ms IPS 24M2N3200L</p>
+                    <div class="product-price"><span>R$ 734,90</span></div>
+                    <p class="installment-text">Em até 5x de R$ 146,99 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(354)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="9" data-product-name="PlayStation 5" data-product-price="3899.00">
+                    <img src="https://m.media-amazon.com/images/I/51SM5xU-M1L._AC_SX679_.jpg" alt="PlayStation®5">
+                    <h3 class="product-title">PlayStation 5</h3>
+                    <p>Edição Slim Digital</p>
+                    <div class="product-price"><span>R$ 3.899,00</span></div>
+                    <p class="installment-text">Em até 12x de R$ 324,95 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(757)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="10" data-product-name="Caixa de Som JBL" data-product-price="2849.90">
+                    <img src="https://m.media-amazon.com/images/I/71FPDlwePVL._AC_SY450_.jpg" alt="Caixa de Som JBL">
+                    <h3 class="product-title">Caixa de Som JBL</h3>
+                    <p> Boombox 4, Cor Preta, Bluetooth, Graves Personalizados, Bateria de até 34h, Áudio Lossless</p>
+                    <div class="product-price"><span>R$ 2.849,90</span></div>
+                    <p class="installment-text">Em até 12x de R$ 237,49 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(578)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="11" data-product-name="Volante Logitech" data-product-price="2469.49">
+                    <img src="https://m.media-amazon.com/images/I/61TmnmXxxhL._AC_SX522_.jpg" alt="Volante Logitech">
+                    <h3 class="product-title">Volante Logitech</h3>
+                    <p>Para Xbox Series X|S, Xbox One e PC com Force Feedback TRUEFORCE, Pedais Responsivos, Launch Control e Acabamento em Couro.</p>
+                    <div class="product-price"><span>R$ 2.469,49</span></div>
+                    <p class="installment-text">Em até 12x de R$ 205,79 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9734 <span class="review-count">(287)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="12" data-product-name="Microsoft Xbox Series S" data-product-price="3549.90">
+                    <img src="https://m.media-amazon.com/images/I/61mRVct105L._AC_SX522_.jpg" alt="Microsoft Xbox Series S">
+                    <h3 class="product-title">Microsoft Xbox Series S</h3>
+                    <p>512 GB All-Digital Console de jogos + 1 controle sem fio Xbox, branco - resolução de 1440p, até 120 FPS, 802.11ac 2x2 WiFi - WEPGPY HDMI Cabo.</p>
+                    <div class="product-price"><span>R$ 3.549,90</span></div>
+                    <p class="installment-text">Em até 12x de R$ 295,80 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(486)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+                
+                <article class="product-card" data-product-id="13" data-product-name="Amazon Echo Alexa" data-product-price="489.00">
+                    <img src="https://lojaibyte.vteximg.com.br/arquivos/ids/413394-1200-1200/amazon-echo-dot-5-geracao-smart-speaker-com-alexa-com-relogio-azul01-min.jpg?v=638211361959200000" alt="Controle PS5">
+                    <h3 class="product-title">Amazon Echo Alexa</h3>
+                    <p>Dot 5ª Geração, Smart Speaker, Alexa, com Relógio, Azul</p>
+                    <div class="product-price"><span>R$ 489,00</span></div>
+                    <p class="installment-text">Em até 8x de R$ 61,12 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(354)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="14" data-product-name="Notebook Dell Inspiron 15" data-product-price="2789.00">
+                    <img src="https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/inspiron-notebooks/15-3520/media-gallery/notebook-inspiron-15-3520-black-gallery-10.psd?fmt=png-alpha&pscan=auto&scl=1&hei=320&wid=482&qlt=100,1&resMode=sharp2&size=482,320&chrss=full" alt="Notebook Dell Inspiron 15">
+                    <h3 class="product-title">Notebook Dell Inspiron 15</h3>
+                    <p>EVNIA 24" 180Hz 0,5ms IPS 24M2N3200L</p>
+                    <div class="product-price"><span>R$ 2.789,00</span></div>
+                    <p class="installment-text">Em até 12x de R$ 232,41 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(354)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="15" data-product-name="iPhone 17 Pro Max" data-product-price="12499.10">
+                    <img src="https://images7.kabum.com.br/produtos/fotos/925357/iphone-17-pro-max-apple-256gb-48mp-tela-6-9-super-retina-xdr-azul-intenso_1757698084_gg.jpg" alt="iPhone 17 Pro Max">
+                    <h3 class="product-title">iPhone 17 Pro Max</h3>
+                    <p>Apple 256GB, Câmera Tripla Fusion de 48MP, Tela 6.9" Super Retina XDR, Azul-intenso</p>
+                    <div class="product-price"><span>R$ 12.499,10</span></div>
+                    <p class="installment-text">Em até 12x de R$ 1.041,59 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(354)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="16" data-product-name="Processador AMD Ryzen 5" data-product-price="449.00">
+                    <img src="https://media.pichau.com.br/media/catalog/product/cache/2f958555330323e505eba7ce930bdf27/1/0/100-100000457box1.jpg" alt="Processador AMD Ryzen 5">
+                    <h3 class="product-title">Processador AMD Ryzen 5</h3>
+                    <p>Ryzen 5 AMD 5500, 6-Core, 12-Threads, 3.6GHz (4.2GHz Turbo), Cache 19MB, AM4, 100-100000457BOX</p>
+                    <div class="product-price"><span>R$ 449,00</span></div>
+                    <p class="installment-text">Em até 6x de R$ 74,83 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(354)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="17" data-product-name="Teclado Mecanico Marvo" data-product-price="89.90">
+                    <img src=" https://media.pichau.com.br/media/catalog/product/cache/2f958555330323e505eba7ce930bdf27/k/g/kg933g-bkv24_1.jpg" alt="Teclado Mecanico Marvo">
+                    <h3 class="product-title">Teclado Mecanico Marvo</h3>
+                    <p>KG933G, RGB, ABNT2, Switch Vermelho, Preto, KG933G-BK</p>
+                    <div class="product-price"><span>R$ 89,90</span></div>
+                    <p class="installment-text">Em até 3x de R$ 29,97 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(354)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="18" data-product-name="PC Gamer Mancer Krampus" data-product-price="3399.90">
+                    <img src="https://media.pichau.com.br/media/catalog/product/cache/2f958555330323e505eba7ce930bdf27/p/c/pc-narok-v2-gpu-p-001_52.jpg" alt="PC Gamer Mancer Krampus">
+                    <h3 class="product-title">PC Gamer Mancer Krampus</h3>
+                    <p>AMD Ryzen 5 5500, GeForce RTX 3060 12GB, 16GB DDR4, SSD 480GB</p>
+                    <div class="product-price"><span>R$ 3.399,90</span></div>
+                    <p class="installment-text">Em até 12x de R$ 283,32 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(354)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="19" data-product-name="Garrafa Térmica Inox Goldentec GT" data-product-price="119.90">
+                    <img src="https://lojaibyte.vteximg.com.br/arquivos/ids/432115-1200-1200/garrafa-goldentec-roxo-500-ml-001-min.jpg?v=638604665241370000" alt="Garrafa Térmica Inox Goldentec GT">
+                    <h3 class="product-title">Garrafa Térmica Inox Goldentec GT</h3>
+                    <p>Colors 500ml Roxo para bebidas quentes ou frias com tampa com bico e base emborrachada</p>
+                    <div class="product-price"><span>R$ 119,90</span></div>
+                    <p class="installment-text">Em até 4x de R$ 29,97 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(354)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+
+                <article class="product-card" data-product-id="20" data-product-name="Placa de Vídeo MSI GeForce RTX 5070" data-product-price="3799.90">
+                    <img src="https://images7.kabum.com.br/produtos/fotos/725587/placa-de-video-msi-geforce-rtx-5070-12g-ventus-2x-oc-g5070-12v2c_1741201246_gg.jpg" alt="Placa de Vídeo MSI GeForce RTX 5070">
+                    <h3 class="product-title">Placa de Vídeo MSI GeForce RTX 5070</h3>
+                    <p>12G VENTUS 2X OC,12 GB GDDR7, 28Gbps, NVIDIA GeForce RTX 5070- G5070-12V2C</p>
+                    <div class="product-price"><span>R$ 3.799,90</span></div>
+                    <p class="installment-text">Em até 12x de R$ 316,66 sem juros</p>
+                    <p class="rate">&#9733;&#9733;&#9733;&#9733;&#9733 <span class="review-count">(354)</span></p>
+                    <button class="buy-btn">Comprar Agora</button>
+                    <button class="btn-cart add-to-cart-btn">Adicionar ao Carrinho</button>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>🛒 Seu Carrinho</h3>
+            <button class="close-btn" id="close-cart-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart-message">Seu carrinho está vazio.</p>
+        </div>
+        <div class="cart-summary">
+            <div class="total-line">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">R$ 0,00</span>
+            </div>
+            <button class="btn-primary checkout-btn">Finalizar Compra</button>
+            <button class="clear-cart-btn" id="clear-cart-btn">Esvaziar Carrinho</button>
+        </div>
+    </div>
+    
+    <div id="toast" class="toast">
+        Item adicionado ao carrinho!
+    </div>
+
+    <footer id="contato">
+        <div class="container footer-content">
+            <div class="contact-info footer-col">
+                <h4>Fale Conosco</h4>
+                <p>Email: <a href="mailto:contato@falconking.com.br">contato@falconking.com.br</a></p>
+                <p>Telefone: (85) 8936-0593</p>
+            </div>
+
+            <div class="useful-links footer-col">
+                <h4>Institucional</h4>
+                <ul>
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Políticas de Troca</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                </ul>
+            </div>
+
+            <div class="contatos-flutuantes footer-col social-links">
+                <h4>Siga-nos</h4>
+                <a href="https://wa.me/+5585989360593?text=Olá, fiquei interessado em um dos seus produtos!" target="_blank"
+                    class="social-icon" title="Fale conosco pelo WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.instagram.com/loja_falconking/" target=" _blank" class="social-icon"
+                    title="Siga-nos no Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <div class="container">
+                <p>&copy; 2025 Falcon King. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/+5585989360593?text=Olá, fiquei interessado em um dos seus produtos!" target="_blank"
+        class="floating-btn whatsapp-btn" title="Fale conosco pelo WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="#inicio" class="floating-btn back-to-top" title="Voltar ao Topo">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
